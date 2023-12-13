@@ -6,6 +6,11 @@ Esta investigación busca arrojar luz sobre los motivos subyacentes detrás de l
 ## Fuentes de datos
 Para el desarrollo de esta práctica y con el objetivo de encontrar conocimiento en un conjunto de datos preseleccionado, se ha elegido como fuente principal, una base de datos del CDC sobre la mortalidad en Estados Unidos la cual se puede encontrar en el siguiente [enlace](https://www.kaggle.com/datasets/cdc/mortality). Cuenta con 10 archivos con mas de 1.500.000 registros en cada uno, están divididos por años y entre 2005 y 2015. 
 
+Como segunda fuente de datos se ha utilizado una base de datos con los ratios de suicidio divididos por categorías en Estados Unidos en distintos años. La base de datos se encuentra en el siguiente [enlace](https://www.cdc.gov/nchs/pressroom/sosmap/suicide-mortality/suicide.htm).
+
+Por ultimo hemos usado otra fuente de datos la cual guarda los ratios de desempleo de Estados Unidos en distintos años. Podemos encontrar esta fuente en el siguiente [enlace](https://www.kaggle.com/datasets/aniruddhasshirahatti/us-unemployment-dataset-2010-2020).
+
+Una vez indicadas las fuentes de datos cabe recalcar que, como fuente principal usaremos la primera mientras que las otras dos seran usadas como enriquecimiento.
 
 ## Hipótesis
  - Dentro del conjunto de individuos cuya causa de muerte es el suicidio, se asocia la misma a un menor nivel educativo (escuela secundaria incompleta) entre los hombres, pero no entre las mujeres, para el período 2005-2015.
