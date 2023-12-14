@@ -26,14 +26,63 @@ Una vez indicadas las fuentes de datos cabe recalcar que, como fuente principal 
 [Implementación de los algortimos](https://colab.research.google.com/drive/1Gu-41VWc-eTO4X0aPA3KbqrsmtSTzhJi#scrollTo=FG37wrqvynX7)
 ### K-MEANS
 ### DBSCAN
+DBSCAN (Density-Based Spatial Clustering of Applications with Noise) es un algoritmo de clustering utilizado en el campo de machine learning y minería de datos. Su enfoque principal es identificar agrupamientos en conjuntos de datos basándose en la densidad de puntos. A diferencia de otros algoritmos de clustering, DBSCAN no requiere la especificación previa del número de clusters y puede identificar clusters de formas y tamaños irregulares.
+
+El algoritmo funciona definiendo un "vecindario" alrededor de cada punto de datos y clasificando los puntos en base a su densidad local. Puntos que tienen suficientes vecinos dentro de un radio específico se consideran parte de un cluster, mientras que aquellos que están aislados se clasifican como ruido. Esto permite la detección de clusters de diferentes formas y tamaños, así como la identificación de puntos atípicos. DBSCAN es eficiente y robusto, pero su rendimiento puede depender de la elección adecuada de parámetros como el radio del vecindario y el número mínimo de puntos para formar un cluster.
+
+Si observamos la implementación del algoritmo en el Colab encontramos primero el uso del elbow method para poder determinar que combinación es mas correcta. Como podemos observar encontramos una linea recta a lo cual no estamos acostumbrados. Viendo este resultado nos surgen dudas, si vemos los gráficos de los datos, nos fijamos en que la mayoría de nuestros datos son categóricos, y que la dispersion es nula, concluimos que la propia intersección de las dimensiones son clusters como tal, por lo que el DBScan no es capaz de realizar ninguna clusterizacion relevante. Podemos concluir que por la naturaleza de los datos y el funcionamiento del algoritmo este no es una propuesta correcta como solución.
 ### RANDOM FOREST
+Random Forest es un algoritmo de aprendizaje supervisado que construye múltiples árboles de decisión durante el entrenamiento. Cada árbol se entrena con una muestra aleatoria del conjunto de datos y considera solo un subconjunto aleatorio de características en cada nodo de decisión. 
+
+Durante la predicción, combina las salidas de los árboles para obtener un resultado final más robusto y preciso, lo que lo hace efectivo para clasificación y regresión. La aleatoriedad en la construcción de árboles reduce el sobreajuste y proporciona una evaluación de la importancia de las características.
 ### KNN
+K-Nearest Neighbors (KNN) es un algoritmo de aprendizaje supervisado utilizado para clasificación y regresión. La idea central de KNN es asignar una etiqueta o predecir un valor para un nuevo punto de datos basándose en las etiquetas de los puntos cercanos en el espacio de características. La "k" en KNN representa el número de vecinos más cercanos que se toman en cuenta. En clasificación, la etiqueta del nuevo punto se determina por mayoría de votos entre sus k vecinos más cercanos, mientras que en regresión, se calcula un promedio ponderado de los valores de los k vecinos para predecir el valor del nuevo punto. KNN es simple pero efectivo, y su rendimiento puede depender de la elección adecuada del valor de k y de la métrica de distancia utilizada, como la distancia euclidiana.
 ### Naive Bayes
+Naive Bayes es un algoritmo de clasificación probabilístico basado en el teorema de Bayes. Se fundamenta en la suposición "ingenua" de independencia condicional entre las características, lo que significa que asume que cada característica contribuye de manera independiente a la probabilidad de pertenencia a una clase dada. A pesar de esta simplicidad, Naive Bayes ha demostrado ser efectivo en diversas aplicaciones, como clasificación de texto y filtrado de spam. 
+
+El algoritmo calcula las probabilidades posteriores de pertenencia a cada clase para un dato dado y clasifica el dato según la clase con la probabilidad más alta. Aunque su suposición de independencia puede no ser siempre realista, Naive Bayes es computacionalmente eficiente y puede ser una opción poderosa en situaciones donde la ingenuidad no compromete significativamente el rendimiento.
 ### Regresión
+La regresión es una técnica que modela la relación entre una variable dependiente y una o más variables independientes. Se utiliza para predecir valores numéricos o clasificar etiquetas categóricas. Los modelos de regresión ajustan funciones matemáticas a datos de entrenamiento y se evalúan mediante métricas como el error cuadrático medio. Los métodos comunes incluyen regresión lineal, regresión polinómica y modelos regularizados.
 ## Manual de usuario
 ### Requisitos
+1. Es necesario tener al menos 9 GB de memoria disponibles. Esto es debido al gran volumen de datos que vamos a utilizar.
+2. Es requisito tener python instalado en la maquina donde vayamos a ejecutar el programa.
 ### Instalación
+En primer lugar deberemos hacer un git clone o descargar el zip del repositorio:
+
+`git clone https://github.com/CeliaDiaz17/Mineria.git`
+
+Una vez clonado el repositorio o descomprimido el proyecto en la ruta deseada deberemos ejecutar el archivo config.ps1 (unificar installfirefox con config y añadir la creacion y activacion de un venv)
+
+`.\config.ps1` 
+
+Tras esto el proyecto ya podrá ser ejecutado
 ### Descarga de los datos
+Al ejecutar el programa se nos mostrar un menú con distintas opciones:
+
+![image](https://github.com/CeliaDiaz17/Mineria/assets/91546966/62f48e9b-e450-4c07-ac2c-0e68ec39be4f)
+
+La primera es para poder realizar la descarga de las fuentes de datos previamente mencionadas en esta documentación. Al seleccionar esta opción se nos mostrar otro menú con 3 opciones de descarga, una por cada fuente de datos:
+
+![image](https://github.com/CeliaDiaz17/Mineria/assets/91546966/f12a2964-cecb-46d5-ac6c-d2dc88a0f7eb)
+
+La descarga es automática, solo deberemos seleccionar cual de ellas queremos y esperar a que la descarga finalice, Ten en cuenta que debido a el volumen de datos la primera fuente de datos puede tardar mas de lo esperado.
 ### Procesamiento de los datos
+Como hemos visto en la imagen 1, la segunda, tercera y cuarta opción están destinadas a la creación de las distintas capas de los datos siendo la capa raw las fuentes de datos con el menor procesamiento posible y la gold con los datos preparados directamente para el uso de los algoritmos de minería. 
+
+Los tres menús siguen la misma lógica, al seleccionar la opción de la capa que deseamos crear podemos seleccionar a su vez que fuente de datos vamos a utilizar. Como ejemplo pondremos el menu de la capa raw:
+
+![image](https://github.com/CeliaDiaz17/Mineria/assets/91546966/e10e0e88-086f-4843-aaa3-70a7dd043b26)
+
+En el caso de la capa gold encontramos una peculiaridad. Tenemos una nueva opción, la unión de la segunda y tercera fuente de datos ya que es posible unirlas y transfórmalas en una única ficha de datos. Para poder seleccionar esta opción deberemos haber creado previamente las dos capas gold de las fuentes de datos a unir.
+
+![image](https://github.com/CeliaDiaz17/Mineria/assets/91546966/bb071622-bf91-4ecf-9642-df3615fdacdc)
+
 ### Subida de datos
+Como ultima opción del menú encontramos la subida de todas las capas a la bbdd de oracle la cual usaremos mas tarde en el colab. El menú nuevamente es simple e intuitivo, podemos seleccionar que capa en especifico deseamos subir. En este caso no trataremos los archivos por individual si no por capas, de esta forma si seleccionamos la opción de volcar los datos de la capa raw todos los archivos pertenecientes a esta capa serán subidos a la base de datos.
+
+![image](https://github.com/CeliaDiaz17/Mineria/assets/91546966/408ded24-6dee-4568-9422-f1538a194622)
+
 ### Uso de los algoritmos
+La ejecución de los algoritmos ha sido implementada en Google Colab al cual podemos acceder desde el siguiente [enlace](https://colab.research.google.com/drive/1Gu-41VWc-eTO4X0aPA3KbqrsmtSTzhJi#scrollTo=FG37wrqvynX7). 
+
