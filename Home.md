@@ -47,12 +47,13 @@ La regresión es una técnica que modela la relación entre una variable dependi
 ### Requisitos
 1. Es necesario tener al menos 9 GB de memoria disponibles. Esto es debido al gran volumen de datos que vamos a utilizar.
 2. Es requisito tener python instalado en la maquina donde vayamos a ejecutar el programa.
+3. Es necesario tener Firefox instalado.
 ### Instalación
 En primer lugar deberemos hacer un git clone o descargar el zip del repositorio:
 
 `git clone https://github.com/CeliaDiaz17/Mineria.git`
 
-Una vez clonado el repositorio o descomprimido el proyecto en la ruta deseada deberemos ejecutar el archivo config.ps1 (unificar installfirefox con config y añadir la creacion y activacion de un venv)
+Una vez clonado el repositorio o descomprimido el proyecto en la ruta deseada deberemos ejecutar el archivo config.ps1
 
 `.\config.ps1` 
 
