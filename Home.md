@@ -21,7 +21,7 @@ Una vez indicadas las fuentes de datos cabe recalcar que, como fuente principal 
 ## Entregables
 - [Entregable 1: Recopilación de Información y Formulación de Hipótesis](https://drive.google.com/file/d/1aHq2ydr04wIRm_Wjq5P_hUbaeeaAeEvs/view?usp=sharing)
 - [Entregable 2: Selección, Limpieza y Transformación](https://drive.google.com/file/d/1KrBr3vgSqmP5zvL3kUCcfomGvWA2M3At/view?usp=sharing)
-- Entregable 3: Minería de datos, Resultados y Conclusiones: (enlace)
+- [Entregable 3: Minería de datos, Resultados y Conclusiones:](https://drive.google.com/file/d/18YjE9mkhNVdVAF9Z_g5RbXD0pDn4Z0J1/view?usp=drivesdk)
 ## Algoritmos
 [Implementación de los algortimos](https://colab.research.google.com/drive/1Gu-41VWc-eTO4X0aPA3KbqrsmtSTzhJi?usp=sharing)
 ### K-MEANS
