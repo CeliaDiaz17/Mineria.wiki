@@ -23,7 +23,7 @@ Una vez indicadas las fuentes de datos cabe recalcar que, como fuente principal 
 - [Entregable 2: Selección, Limpieza y Transformación](https://drive.google.com/file/d/1KrBr3vgSqmP5zvL3kUCcfomGvWA2M3At/view?usp=sharing)
 - Entregable 3: Minería de datos, Resultados y Conclusiones: (enlace)
 ## Algoritmos
-[Implementación de los algortimos](https://colab.research.google.com/drive/1Gu-41VWc-eTO4X0aPA3KbqrsmtSTzhJi#scrollTo=FG37wrqvynX7)
+[Implementación de los algortimos](https://colab.research.google.com/drive/1Gu-41VWc-eTO4X0aPA3KbqrsmtSTzhJi?usp=sharing)
 ### K-MEANS
 K-Means es un algoritmo de clustering utilizado en el aprendizaje automático y la minería de datos que agrupa datos en k clústeres definidos por la cercanía a los centroides de cada clúster. La selección del número de clústeres k es fundamental y se suelen acompañar con métodos como el codo para determinar el valor óptimo de k basándose en la distorsión y el coeficiente de silueta, que evalúan la cohesión y la separación de los clústeres, respectivamente.
 
