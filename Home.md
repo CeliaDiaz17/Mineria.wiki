@@ -19,9 +19,9 @@ Una vez indicadas las fuentes de datos cabe recalcar que, como fuente principal 
 
 - La tasa de edad de los individuos blancos que se han suicidado aumenta, es decir, hay mayor cantidad de adultos que de jóvenes. Sin embargo, la gente no blanca en años de juventud se suicida más que en la mediana edad o la vejez.
 ## Entregables
-- Entregable 1 (titulo?): (enlace)
-- Entregable 2 (titulo?): (enlace)
-- Entregable 3 (titulo?): (enlace)
+- [Entregable 1: Recopilación de Información y Formulación de Hipótesis](https://drive.google.com/file/d/1aHq2ydr04wIRm_Wjq5P_hUbaeeaAeEvs/view?usp=sharing)
+- [Entregable 2: Selección, Limpieza y Transformación](https://drive.google.com/file/d/1KrBr3vgSqmP5zvL3kUCcfomGvWA2M3At/view?usp=sharing)
+- Entregable 3: Minería de datos, Resultados y Conclusiones: (enlace)
 ## Algoritmos
 [Implementación de los algortimos](https://colab.research.google.com/drive/1Gu-41VWc-eTO4X0aPA3KbqrsmtSTzhJi#scrollTo=FG37wrqvynX7)
 ### K-MEANS
@@ -43,8 +43,14 @@ K-Nearest Neighbors (KNN) es un algoritmo de aprendizaje supervisado utilizado p
 Naive Bayes es un algoritmo de clasificación probabilístico basado en el teorema de Bayes. Se fundamenta en la suposición "ingenua" de independencia condicional entre las características, lo que significa que asume que cada característica contribuye de manera independiente a la probabilidad de pertenencia a una clase dada. A pesar de esta simplicidad, Naive Bayes ha demostrado ser efectivo en diversas aplicaciones, como clasificación de texto y filtrado de spam. 
 
 El algoritmo calcula las probabilidades posteriores de pertenencia a cada clase para un dato dado y clasifica el dato según la clase con la probabilidad más alta. Aunque su suposición de independencia puede no ser siempre realista, Naive Bayes es computacionalmente eficiente y puede ser una opción poderosa en situaciones donde la ingenuidad no compromete significativamente el rendimiento.
-### Regresión
-La regresión es una técnica que modela la relación entre una variable dependiente y una o más variables independientes. Se utiliza para predecir valores numéricos o clasificar etiquetas categóricas. Los modelos de regresión ajustan funciones matemáticas a datos de entrenamiento y se evalúan mediante métricas como el error cuadrático medio. Los métodos comunes incluyen regresión lineal, regresión polinómica y modelos regularizados.
+
+### Árboles de Decisión
+
+Se utilizan para realizar tareas de clasificación y regresión. El objetivo principal de los árboles de decisión es tomar decisiones basadas en datos. Pueden utilizarse tanto para problemas de clasificación como para problemas de regresión. En el caso de clasificación, el árbol asigna una etiqueta a una instancia, mientras que en regresión, predice un valor numérico.
+
+Una de las principales ventajas de los árboles de decisión es su capacidad para ser interpretados de manera intuitiva. Los nodos del árbol representan decisiones basadas en características específicas, y las ramas representan las posibles salidas de esas decisiones. Esto facilita la comprensión de cómo se toman las decisiones.
+
+
 ## Manual de usuario
 ### Requisitos
 1. Es necesario tener al menos 9 GB de memoria disponibles. Esto es debido al gran volumen de datos que vamos a utilizar.
