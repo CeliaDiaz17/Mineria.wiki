@@ -35,6 +35,8 @@ Si observamos la implementación del algoritmo en el Colab encontramos primero e
 Random Forest es un algoritmo de aprendizaje supervisado que construye múltiples árboles de decisión durante el entrenamiento. Cada árbol se entrena con una muestra aleatoria del conjunto de datos y considera solo un subconjunto aleatorio de características en cada nodo de decisión. 
 
 Durante la predicción, combina las salidas de los árboles para obtener un resultado final más robusto y preciso, lo que lo hace efectivo para clasificación y regresión. La aleatoriedad en la construcción de árboles reduce el sobreajuste y proporciona una evaluación de la importancia de las características.
+
+En el desarrollo de la práctica se han rechazado los resultados proporcionados por los modelos de Random Forest debido a la naturaleza de los datos y a la incapacidad de extraer conocimiento de los mismos.
 ### KNN
 K-Nearest Neighbors (KNN) es un algoritmo de aprendizaje supervisado utilizado para clasificación y regresión. La idea central de KNN es asignar una etiqueta o predecir un valor para un nuevo punto de datos basándose en las etiquetas de los puntos cercanos en el espacio de características. La "k" en KNN representa el número de vecinos más cercanos que se toman en cuenta. En clasificación, la etiqueta del nuevo punto se determina por mayoría de votos entre sus k vecinos más cercanos, mientras que en regresión, se calcula un promedio ponderado de los valores de los k vecinos para predecir el valor del nuevo punto. KNN es simple pero efectivo, y su rendimiento puede depender de la elección adecuada del valor de k y de la métrica de distancia utilizada, como la distancia euclidiana.
 ### Naive Bayes
